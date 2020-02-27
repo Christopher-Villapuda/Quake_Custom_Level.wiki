@@ -1,0 +1,1 @@
+Top view of the map in its entirety
