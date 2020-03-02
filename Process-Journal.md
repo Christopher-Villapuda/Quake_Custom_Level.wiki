@@ -1,1 +1,4 @@
 The process of making the map
+
+# Day 1 3/2/2020
+The theme for this level is going to be risk and reward. I want to base a level not just around players mechanical prowess, but also their intuition. The level should be fairly simple to remember, with the center being the anchor point for the map. Where the best weapon is out for grabs, but dying is also a high probability. Having power-ups set up in specific areas of the map should also allow for players to anticipate where other players will be; if they are not at the center of the map. Overall I want to make a map that  makes players feel as if they won or lost because of their skill and not because of an overpowered weapon or power-up.
