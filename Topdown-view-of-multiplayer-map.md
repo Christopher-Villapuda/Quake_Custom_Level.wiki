@@ -1,1 +1,0 @@
-![](images/Topdown%20Multiplayer%20map.png)
