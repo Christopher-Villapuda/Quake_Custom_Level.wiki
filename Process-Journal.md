@@ -23,5 +23,6 @@ New columns added to each corner for aesthetic, and gameplay enhancement. Textur
 Center level weapons have been changed from the rocket launcher to the lightning gun; upon unanimous player feedback. Support columns added to corners of each map to break line of sight for those chasing a target. Alternatively it provides cover for those exiting teleporters so as to not get "camped" Items where relocated inside of a cavity of these pillars to reduce clutter on floor pickups and spread items further apart. Invulnerability pickup replaced with invisibility pickup. Teleporter spawns fixed so now all teleporters accurately leave players where they are supposed to be. Ramps grade slightly changed to make player movement more fluid with little to no clipping on ramps.
 
 ### Before Texturing
-
+![Untextured](https://user-images.githubusercontent.com/49170925/79401400-96a82500-7f4e-11ea-8339-73ad5edeefae.png)
 ### After Texturing
+![Textured](https://user-images.githubusercontent.com/49170925/79401421-a6276e00-7f4e-11ea-9b47-e2cdc29e05e6.png)
