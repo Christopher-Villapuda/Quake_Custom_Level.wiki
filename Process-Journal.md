@@ -16,9 +16,11 @@ Overall it seemed that the lava pit needed to be changed, as it is too hard to g
 # Day 45 : Major Updates 4/15/2020
 Multiple updates and revisions to art, and gameplay have been implemented. 
 
-## Art: New columns added to each corner for aesthetic, and gameplay enhancement. Textures added to all surfaces to finalize the overall design of the level map. Light sources lessened to create slightly darker areas, with less reflection on darker textures. Arches added to teleporters to better blend in with level design.
+## Art: 
+New columns added to each corner for aesthetic, and gameplay enhancement. Textures added to all surfaces to finalize the overall design of the level map. Light sources lessened to create slightly darker areas, with less reflection on darker textures. Arches added to teleporters to better blend in with level design.
 
-## Gameplay: Center level weapons have been changed from the rocket launcher to the lightning gun; upon unanimous player feedback. Support columns added to corners of each map to break line of sight for those chasing a target. Alternatively it provides cover for those exiting teleporters so as to not get "camped" Items where relocated inside of a cavity of these pillars to reduce clutter on floor pickups and spread items further apart. Invulnerability pickup replaced with invisibility pickup. Teleporter spawns fixed so now all teleporters accurately leave players where they are supposed to be. Ramps grade slightly changed to make player movement more fluid with little to no clipping on ramps.
+## Gameplay: 
+Center level weapons have been changed from the rocket launcher to the lightning gun; upon unanimous player feedback. Support columns added to corners of each map to break line of sight for those chasing a target. Alternatively it provides cover for those exiting teleporters so as to not get "camped" Items where relocated inside of a cavity of these pillars to reduce clutter on floor pickups and spread items further apart. Invulnerability pickup replaced with invisibility pickup. Teleporter spawns fixed so now all teleporters accurately leave players where they are supposed to be. Ramps grade slightly changed to make player movement more fluid with little to no clipping on ramps.
 
 ### Before Texturing
 
